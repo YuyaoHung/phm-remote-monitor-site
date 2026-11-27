@@ -60,6 +60,6 @@ OAuth 授權憑證及帳號設定由桌面應用程式儲存在使用者電腦�
 
 專案問題回報：[PHM Remote Monitor GitHub Issues](https://github.com/YuyaoHung/phm-remote-monitor-site/issues)
 
-> 正式提交 Google 品牌驗證前，請在此補充有效支援電子郵件地址，並核對上述內容與實際部署程式一致。
+如有隱私權、Google 帳號授權或資料刪除相關疑問，請透過電子郵件聯絡：[0975492085a@gmail.com](mailto:0975492085a@gmail.com)
 
 [返回首頁](./)
