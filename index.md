@@ -44,4 +44,4 @@ PHM Remote Monitor 是一套研究用途的桌面應用程式，提供設備量�
 
 專案與問題回報：[GitHub 專案頁面](https://github.com/YuyaoHung/phm-remote-monitor-site/issues)
 
-> 正式向 Google 提交品牌驗證前，請補充可聯絡的支援電子郵件地址。
+支援聯絡信箱：[0975492085a@gmail.com](mailto:0975492085a@gmail.com)
